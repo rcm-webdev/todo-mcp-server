@@ -13,3 +13,12 @@
 - `express` to define routes and handle middleware
 - `jsonwebtoken` + `jwks-client` to verify tokens with **Kinde**
 - `express-session` will take care of managing session state so users can stay logged in across requests.
+
+## Database Architecture
+
+```
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   setup-db.ts   │───▶│  Neon Database  │───▶│   PostgreSQL    │
+│   (Schema)      │    │   (Serverless)  │    │   (Tables)      │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+```
