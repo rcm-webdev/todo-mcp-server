@@ -22,3 +22,6 @@
 │   (Schema)      │    │   (Serverless)  │    │   (Tables)      │
 └─────────────────┘    └─────────────────┘    └─────────────────┘
 ```
+
+## Authentication
+- OAuth login and logout managed with Kinde
